@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22526007672",
+    "project_id": "server-ad4b4",
+    "storage_bucket": "server-ad4b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22526007672:android:6b28575a770759b20dd08d",
+        "android_client_info": {
+          "package_name": "com.example.voice_courses_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRwnh3O2P3ShtzWJyXMNGApPxQo6WDC5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
